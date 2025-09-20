@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <!-- Основные мета-теги для корректного отображения -->
+  <meta charset="UTF-8" />
+  <!-- Viewport для адаптивности на мобильных устройствах -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GPT-4</title>
+  <!-- Иконка сайта -->
+  <link rel="shortcut icon" href="./assets/img/favicon.ico" type="image/x-icon" />
+  <!-- Подключение основного CSS файла -->
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <!-- Декоративные элементы фона - круги для визуального оформления -->
+  <img src="./assets/img/circle-01.svg"  class="hero_circle1">
+  <img src="./assets/img/circle-03.svg"  class="hero_circle3">
+  <img src="./assets/img/circle-02.svg"  class="hero_circle2">
+  
+  <!-- Основной контейнер страницы -->
+  <div class="page">
+    <!-- СЕКЦИЯ ХЕДЕРА (ШАПКИ) -->
+    <section class="section header">
+      <!-- Логотип сайта -->
+      <div class="header__logo">
+        <a href="#" class="logo__link">
+          <img class="link__name" src="./assets\logo.svg" />
+        </a>
+      </div>
+      
+      <!-- ГАМБУРГЕР-МЕНЮ (только для мобильных устройств) -->
+      <!-- Кнопка с тремя полосками для открытия мобильного меню -->
+      <button class="header__burger_menu" aria-label="Открыть меню">
+        <span class="burger__line"></span>  <!-- Первая полоска -->
+        <span class="burger__line"></span>  <!-- Вторая полоска -->
+        <span class="burger__line"></span>  <!-- Третья полоска -->
+      </button>
+      
+      <!-- ПРАВАЯ ЧАСТЬ ХЕДЕРА (навигация + кнопки) -->
+      <div class="header__right">
+        <!-- Основное меню навигации -->
+        <aside class="header__menu">
+          <ul class="menu">
+            <li class="menu__item active">  <!-- Активная страница -->
+              <a href="#" class="item__link">Главная</a>
+            </li>
+            <li class="menu__item">
+              <a href="#" class="item__link">Что такое GPT?</a>
+            </li>
+            <li class="menu__item">
+              <a href="#" class="item__link">Open AI</a>
+            </li>
+            <li class="menu__item">
+              <a href="#" class="item__link">Кейсы</a>
+            </li>
+            <li class="menu__item">
+              <a href="#" class="item__link">Библиотека</a>
+            </li>
+          </ul>
+        </aside>
+        
+        <!-- Кнопки входа и регистрации -->
+        <div class="cta_buttons">
+          <a href=""><button class="cta_buttons__singin btn">Войти</button></a>
+          <a href=""><button class="cta_buttons__singin btn primary-btn">
+              Регистрация
+            </button></a>
+        </div>
+      </div>
+      
+      <!-- МОБИЛЬНОЕ МЕНЮ (скрытое по умолчанию, появляется при клике на гамбургер) -->
+      <div class="mobile_menu">
+        <div class="mobile_menu__content">
+          <!-- Список навигации для мобильных устройств -->
+          <ul class="mobile_menu__list">
+            <li class="mobile_menu__item">
+              <a href="#" class="mobile_menu__link">Главная</a>
+            </li>
+            <li class="mobile_menu__item">
+              <a href="#" class="mobile_menu__link">Что такое GPT?</a>
+            </li>
+            <li class="mobile_menu__item">
+              <a href="#" class="mobile_menu__link">Open AI</a>
+            </li>
+            <li class="mobile_menu__item">
+              <a href="#" class="mobile_menu__link">Кейсы</a>
+            </li>
+            <li class="mobile_menu__item">
+              <a href="#" class="mobile_menu__link">Библиотека</a>
+            </li>
+          </ul>
+          <!-- Кнопки для мобильного меню -->
+          <div class="mobile_menu__buttons">
+            <a href="#" class="mobile_menu__btn">Войти</a>
+            <a href="#" class="mobile_menu__btn mobile_menu__btn--primary">Регистрация</a>
+          </div>
+        </div>
+      </div>
+      
+    </section>
+    <!-- СЕКЦИЯ ГЛАВНОГО ЭКРАНА (HERO) -->
+    <section class="section hero_section">
+      <!-- Левая часть с текстом и формой -->
+      <div class="hero_section__left">
+        <h1 class="left__header">
+          Построим Что-нибудь <br>
+           Невероятное с <br> GPT-4 OpenAI
+        </h1>
+        <p class="left__description">
+          Однако кровать для помощи в путешествии неприятна. Не <br> мысли все
+          осуществляют благословение. Снисхождение <br> ко всему, радость,
+          изменение бурной привязанности. <br> Вечеринку мы лет на заказ разрешили.
+        </p>
+        <!-- Форма подписки -->
+        <div class="left__cta_buttons">
+          <input type="text" value="" placeholder="Введите Email" />
+          <button class="cta_buttons__signin btn primary-btn">Начать</button>
+        </div>
+        <!-- Социальное доказательство -->
+        <div class="social_approve">
+          <div class="social_approve__avatars">
+            <img src="./assets/img/people_request_access.svg" alt="People requesting access" />
+          </div>
+          <p class="social_approve__text">1600 человек запросило доступ за последние 24 часа</p>
+        </div>
+      </div>
+      <!-- Правая часть с иллюстрацией -->
+      <div class="hero_section__right">
+        <img src="./assets/img/Illustration.svg" alt="gpt3" />
+      </div>
+    </section>
+    
+    <!-- СЕКЦИЯ БРЕНДОВ (логотипы партнеров) -->
+    <section class="section brands_section">
+      <img class="brands_section__img" src="./assets/img/brands/google.svg" alt="google" />
+      <img class="brands_section__img" src="./assets/img/brands/slack.svg" alt="slack" />
+      <img class="brands_section__img" src="./assets/img/brands/atlassian.svg" alt="atlassian" />
+      <img class="brands_section__img" src="./assets/img/brands/dropbox.svg" alt="dropbox" />
+      <img class="brands_section__img" src="./assets/img/brands/shopify.svg" alt="shopify" />
+    </section>
+    <!-- СЕКЦИЯ "ЧТО ТАКОЕ GPT-4" -->
+    <section class="section what_is_chatgpt_section">
+      <!-- Верхняя часть с описанием -->
+      <div class="what_is_chatgpt_section__top">
+        <h3 class="top__header lined_header">Что такое GPT-4</h3>
+        <p class="top__content">
+          Мы так мнение друзей мне сообщаем как восторг. Вся передняя часть
+          тарелки слышна ох как <br> надо. Его неполноценное и неубедительное место
+          жительства принадлежит ему. <br> Соединение сделало невозможным
+          собственное шумное жилье. На свадьбе светлость Ан <br> настоял на такой
+          человечности.  Дружелюбный холостяцкий вход.
+        </p>
+      </div>
+      <!-- Средняя часть с заголовком и CTA -->
+      <div class="what_is_chatgpt_section__middle">
+        <h2 class="middle__header">
+          Возможности Превосходят Ваше Воображение
+        </h2>
+        <a href="#" class="middle_cta">Исследовать библиотеку</a>
+      </div>
+      <!-- Нижняя часть с карточками возможностей -->
+      <div class="what_is_chatgpt_section__bottom">
+        <div class="bottom__container">
+          <h3 class="container__header lined_header">Чатботы</h3>
+          <p class="container__content">
+            Мы так мнение друзей мне сообщаем как <br> восторг. Вся передняя часть
+             тарелки<br> слышна ох как надо.
+          </p>
+        </div>
+        <div class="bottom__container">
+          <h3 class="container__header lined_header">База Знаний</h3>
+          <p class="container__content">
+            На свадьбе светлость Ан настоял на такой <br>  человечности. Дружелюбный
+            холостяцкий <br>  вход. Как поставить невозможное.
+          </p>
+        </div>
+        <div class="bottom__container">
+          <h3 class="container__header lined_header">Образование</h3>
+          <p class="container__content">
+            На свадьбе светлость Ан настоял на такой <br>  человечности. Дружелюбный
+            холостяцкий <br>  вход. Как поставить невозможное.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="section future_here">
+      <div class="future_here__left">
+        <h2 class="left__header">
+          Будущее Уже наступило <br> и Тебе Нужно Лишь  <br> Осознать. Шагни в  <br> Будущее и
+          Воплоти Его.
+        </h2>
+        <a href="#" class="left__cta">Запросить ранний доступ</a>
+      </div>
+      <div class="future_here__right">
+        <div class="right__container">
+          <h6 class="container__header lined_header">
+            Мгновенное <br>
+            улучшение ситуации <br>
+            с недоверием
+          </h6>
+          <h5 class="container__content">
+            From they fine john he give of rich he. They age and <br> draw mrs like. Improving end distrusts may <br>
+            instantly was household applauded.
+          </h5>
+        </div>
+        <div class="right__container">
+          <h6 class="container__header lined_header">
+            Станьте активным <br>человеком
+          </h6>
+          <h5 class="container__content">
+            Considered sympathize ten uncommonly <br> occasional assistance sufficient not. Letter of on <br> become he
+            tended active enable to.
+          </h5>
+        </div>
+        <div class="right__container">
+          <h6 class="container__header lined_header">
+            Сообщение или я <br> ничего
+          </h6>
+          <h5 class="container__content">
+            Led ask possible mistress relation elegance eat <br> likewise debating. By message or am nothing <br>
+            amongst chiefly address.
+          </h5>
+        </div>
+        <div class="right__container">
+          <h6 class="container__header lined_header">
+            Действительно <br> мальчик, округ <br> закона
+          </h6>
+          <h5 class="container__content">
+            Really boy law county she unable her sister. Feet <br> you off its like like six. Among sex are leave law
+            built now. In built table in an rapid blush.
+          </h5>
+        </div>
+      </div>
+    </section>
+
+    <section class="section vr_section">
+      <div class="vr_section__left">
+        <img src="./assets/img/FeatureImage.svg" alt="FeatureImage" />
+      </div>
+      <div class="vr_section__right">
+        <a href="#" class="vr__cta">Запросить ранний доступ</a>
+        <h2 class="vr__title">Превосходя все <br> ожидания</h2>
+        <p class="vr__description">
+          Однако кровать для помощи в путешествии неприятна. Не <br>
+          мысли все осуществляют благословение. Снисхождение ко <br>
+          всему, радость, изменение бурной привязанности. <br>
+          Вечеринку мы лет на заказ разрешили.
+        </p>
+        <a href="#" class="vr__cta2">Запросить ранний доступ</a>
+      </div>
+    </section>
+
+    <section class="section registration_banner">
+      <div class="registration_banner__content">
+        <div class="registration_banner__text">
+          <h7 class="vr__cta3">Запросить ранний доступ</h7>
+          <h4 class="registration_banner__title">Зарегистрируйтесь и начните исследовать
+            безграничные возможности.</h4>
+        </div>
+        <div class="registration_banner__button">
+          <button class="registration_banner__btn">Начать</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section blog_section">
+      <div class="blog_section__header">
+        <h2 class="blog_section__title">Многое Происходит,
+          Мы Ведем об Этом Блог.</h2>
+      </div>
+      <div class="blog_section__grid">
+
+        <div class="blog_card_container blog_card_container--large">
+          <div class="blog_card__image">
+            <img src="./assets/img/Rectangle22.svg" alt="Rectangle22" />
+          </div>
+          <div class="blog_card__content">
+            <div class="blog_card__date">Сент 26, 2021</div>
+            <h3 class="blog_card__title1">GPT-3 и OpenAI - это <br> будущее. Давайте <br> разберемся, как это?</h3>
+            <a href="#" class="blog_card__link1">Читать полную статью</a>
+          </div>
+        </div>
+
+        <div class="blog_card_container blog_card_container--small">
+          <div class="blog_card__image blog_card__image--small">
+            <img src="./assets/img/Rectangle222.svg" alt="Rectangle222.svg" />
+          </div>
+          <div class="blog_card__content blog_card__content--small">
+            <div class="blog_card__date">Сент 26, 2021</div>
+            <h3 class="blog_card__title">GPT-3 и Openai – это будущее.
+              Давайте разберемся, как<br> это?</h3>
+            <a href="#" class="blog_card__link">Читать полную статью</a>
+          </div>
+        </div>
+
+        <div class="blog_card_container blog_card_container--small">
+          <div class="blog_card__image blog_card__image--small">
+            <img src="./assets/img/Rectangle223.svg" alt="Rectangle223.svg" />
+          </div>
+          <div class="blog_card__content blog_card__content--small">
+            <div class="blog_card__date">Сент 26, 2021</div>
+            <h3 class="blog_card__title">GPT-3 и Openai – это будущее.
+              Давайте разберемся, как<br> это?</h3>
+            <a href="#" class="blog_card__link">Читать полную статью</a>
+          </div>
+        </div>
+
+        <div class="blog_card_container blog_card_container--small">
+          <div class="blog_card__image blog_card__image--small">
+            <img src="./assets/img/Rectangle224.svg" alt="Rectangle224" />
+          </div>
+          <div class="blog_card__content blog_card__content--small">
+            <div class="blog_card__date">Сент 26, 2021</div>
+            <h3 class="blog_card__title">GPT-3 и Openai – это будущее.
+              Давайте разберемся, как <br> это?</h3>
+            <a href="#" class="blog_card__link">Читать полную статью</a>
+          </div>
+        </div>
+
+        <div class="blog_card_container blog_card_container--small">
+          <div class="blog_card__image blog_card__image--small">
+            <img src="./assets/img/Rectangle225.svg" alt="Rectangle225" />
+          </div>
+          <div class="blog_card__content blog_card__content--small">
+            <div class="blog_card__date">Сент 26, 2021</div>
+            <h3 class="blog_card__title">GPT-3 и Openai – это будущее.
+              Давайте разберемся, как <br> это?</h3>
+            <a href="#" class="blog_card__link">Читать полную статью</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+  <!-- НИЖНЯЯ ЧАСТЬ СТРАНИЦЫ -->
+  <div class="last-page">
+   <!-- ФИНАЛЬНЫЙ ПРИЗЫВ К ДЕЙСТВИЮ -->
+   <section class="section final_cta">
+      <div class="final_cta__content">
+        <h2 class="final_cta__title">Хотите Шагнуть в Будущее <br> Раньше Других?</h2>
+        <button class="final_cta__btn">Запросить ранний доступ</button>
+      </div>
+    </section>
+
+    <!-- ФУТЕР ССАЙТА -->
+    <footer class="footer">
+      <div class="footer__inner section">
+        <div class="footer__content">
+          <!-- Колонка с логотипом и адресом -->
+          <div class="footer__col footer__col--logo">
+            <div class="footer__logo">
+              <h3>GPT-3</h3>
+            </div>
+            <p class="footer__address">
+              ул. Пофессора Поздеева, 13, к.Г,<br>
+              Пермь, Пермский край, 614013
+            </p>
+            <p class="footer__address2">Все права защищены</p>
+          </div>
+
+          <!-- Колонка со ссылками -->
+          <div class="footer__col">
+            <h4 class="footer__col__title">Ссылки</h4>
+            <ul class="footer__links">
+              <li><a href="#">Овероны</a></li>
+              <li><a href="#">Соц. сети</a></li>
+              <li><a href="#">Счетчики</a></li>
+              <li><a href="#">Контакты</a></li>
+            </ul>
+          </div>
+
+          <!-- Колонка с информацией о компании -->
+          <div class="footer__col">
+            <h4 class="footer__col__title">Компания</h4>
+            <ul class="footer__links">
+              <li><a href="#">Условия использования</a></li>
+              <li><a href="#">Перс. данные</a></li>
+              <li><a href="#">Контакты</a></li>
+            </ul>
+          </div>
+
+          <!-- Колонка с контактной информацией -->
+          <div class="footer__col">
+            <h4 class="footer__col__title">Контакты</h4>
+            <ul class="footer__links">
+              <li><a href="#"> ул. Пофессора <br>
+                  Поздеева, 13, к.Г, Пермь,</a></li>
+              <li><a href="#">+7 (342) 2-198-520</a></li>
+              <li><a href="#">info@pstu.ru</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+  
+  <!-- Копирайт внизу страницы -->
+  <div class="footer__bottom">
+    <p>© 2023 GPT-4. Все права защищены.</p>
+  </div>
+  
+  <!-- Подключение JavaScript файла для интерактивности -->
+  <script src="./script.js"></script>
+</body>
+
+</html>
